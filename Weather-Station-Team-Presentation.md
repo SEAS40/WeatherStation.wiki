@@ -10,6 +10,7 @@ Were 4 students of the Universidade da Coruña:
 - Ieza Souza Ramos
 
 This semester we are working on the a innovative Weather Station system designed for monitoring ship's subsystems.
+We will develop a system which monitors temperature, humidity and CO level. Using for that sensors for measuring the humidity, temperature and CO and with actuators: buzzer, LCD and LED.
 
 Required Materials
 
