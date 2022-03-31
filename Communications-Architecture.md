@@ -1,1 +1,1 @@
-![Communications_Architecture](https://user-images.githubusercontent.com/100280304/160422345-992bf311-75ab-4cec-969b-6c84d956dc57.png)
+![3Communications_Architecture](https://user-images.githubusercontent.com/100280304/160983075-ee394c47-7295-42e6-91ea-bc304d085525.png)
